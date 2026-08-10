@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praveen Samuvel | Full Stack Developer Portfolio</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.ico">
+    <meta
+      name="description"
+      content="Praveen Samuvel's portfolio rebuilt in HTML, CSS, JavaScript, and Bootstrap."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./assets/site.css" />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-smooth-scroll="true" tabindex="0">
+    <div class="site-noise"></div>
+    <header class="nav-wrap">
+      <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark container">
+        <a class="navbar-brand brand-mark" href="#home">Praveen<span>.</span>Samuvel</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <a class="btn btn-brand btn-sm" href="#contact">Let's connect</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section section-shell">
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+        <div class="container position-relative">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-7">
+              <div class="eyebrow mb-3"><i class="bi bi-sparkles me-2"></i>Full Stack Developer</div>
+              <h1 class="display-title mb-4">
+                Crafting clean digital products with a cinematic finish.
+              </h1>
+              <p class="lead hero-copy mb-4">
+                I design and build fast, reliable web products using React, TypeScript, PHP,
+                MySQL, and AWS. My focus is on performance, security, and interfaces that feel
+                polished from the first click.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a class="btn btn-brand btn-lg" href="#contact">
+                  Let's work together <i class="bi bi-arrow-up-right ms-2"></i>
+                </a>
+                <a class="btn btn-outline-light btn-lg" href="#work">View projects</a>
+              </div>
+              <div class="hero-metrics mt-5">
+                <div class="metric-card">
+                  <div class="metric-value">2+</div>
+                  <div class="metric-label">Internships</div>
+                </div>
+                <div class="metric-card">
+                  <div class="metric-value">200+</div>
+                  <div class="metric-label">Assets managed</div>
+                </div>
+                <div class="metric-card">
+                  <div class="metric-value">&lt;2s</div>
+                  <div class="metric-label">Page loads</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="hero-panel">
+                <div class="hero-image-wrap">
+                  <img
+                    src="./assets/praveen.png"
+                    alt="Portrait of Praveen Samuvel"
+                    class="img-fluid hero-image"
+                  />
+                  <div class="floating-chip chip-top">
+                    <i class="bi bi-award"></i> AWS Cloud Practitioner
+                  </div>
+                  <div class="floating-chip chip-bottom">
+                    <i class="bi bi-geo-alt"></i> Villupuram, Tamil Nadu
+                  </div>
+                </div>
+                <div class="hero-panel-footer">
+                  <div>
+                    <div class="panel-label">Current focus</div>
+                    <div class="panel-text">React, TypeScript, APIs, and secure cloud workflows</div>
+                  </div>
+                  <div class="text-end">
+                    <div class="panel-label">Education</div>
+                    <div class="panel-text">MCA + Diploma in Cyber Security</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker-strip">
+        <div class="ticker-track">
+          <span>React</span><span>TypeScript</span><span>Node APIs</span><span>MySQL</span>
+          <span>Python</span><span>AWS</span><span>Firebase</span><span>Cyber Security</span>
+          <span>React</span><span>TypeScript</span><span>Node APIs</span><span>MySQL</span>
+          <span>Python</span><span>AWS</span><span>Firebase</span><span>Cyber Security</span>
+        </div>
+      </section>
+
+      <section id="about" class="section-shell">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">01 - About</div>
+            <h2>Engineer with a sharp eye for detail.</h2>
+          </div>
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-5">
+              <div class="about-photo-wrap">
+                <img
+                  src="./assets/praveen.png"
+                  alt="Praveen Samuvel portrait"
+                  class="img-fluid about-photo"
+                />
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <p class="section-copy">
+                I'm Praveen Samuvel, a full stack developer from Villupuram, Tamil Nadu. I like
+                problems where performance, security, and clean interfaces all have to hold at the
+                same time: real-time scheduling systems, role-based inventory platforms, and APIs
+                that do not break under load.
+              </p>
+              <p class="section-copy mb-4">
+                This rebuild keeps the portfolio content intact, but gives it a stronger editorial
+                layout, sharper contrast, and a more flexible Bootstrap structure.
+              </p>
+              <div class="row g-3">
+                <div class="col-sm-4">
+                  <div class="info-card">
+                    <div class="info-value">2+</div>
+                    <div class="info-label">Internships</div>
+                  </div>
+                </div>
+                <div class="col-sm-4">
+                  <div class="info-card">
+                    <div class="info-value">200+</div>
+                    <div class="info-label">Assets managed</div>
+                  </div>
+                </div>
+                <div class="col-sm-4">
+                  <div class="info-card">
+                    <div class="info-value">8.12</div>
+                    <div class="info-label">Top GPA marker</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section-shell section-alt">
+        <div class="container">
+          <div class="section-heading d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3">
+            <div>
+              <div class="eyebrow">02 - Selected Work</div>
+              <h2>Things I've built.</h2>
+            </div>
+          </div>
+
+          <div class="row g-4" id="projectGrid">
+            <div class="col-md-6 project-item" data-category="full-stack">
+              <article class="project-card">
+                <div class="project-stack">React.js - TypeScript - REST API - CSS</div>
+                <h3>Doctor Appointment Management System</h3>
+                <p>
+                  Full-stack appointment platform with real-time booking, cancellation, and a live
+                  availability dashboard - zero double-bookings and sub-2s page loads.
+                </p>
+                <a
+                  href="https://github.com/Clouds-3/Doctor-Appointment-Management-System---React-TypeScript"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View project <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </article>
+            </div>
+            <div class="col-md-6 project-item" data-category="php">
+              <article class="project-card">
+                <div class="project-stack">PHP - MySQL - JavaScript</div>
+                <h3>SHC-GCC Lab Management System</h3>
+                <p>
+                  Inventory system for 200+ lab assets with RBAC, secure authentication, CSRF
+                  protection, and parameterized SQL - zero security incidents.
+                </p>
+                <a
+                  href="https://github.com/Clouds-3/Lab-Management-System-in-PHP"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View project <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </article>
+            </div>
+            <div class="col-md-6 project-item" data-category="static">
+              <article class="project-card">
+                <div class="project-stack">HTML5 - CSS - JavaScript - Google Fonts</div>
+                <h3>NutriPlan-Fitness</h3>
+                <p>
+                  Free meal planner built with HTML, CSS, and JavaScript that creates personalized
+                  meal plans, grocery lists, macro breakdowns, a 7-day view, dark mode, and print
+                  export with no backend.
+                </p>
+                <a href="https://github.com/Clouds-3/NutriPlan-Fitness" target="_blank" rel="noreferrer">
+                  View project <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </article>
+            </div>
+            <div class="col-md-6 project-item" data-category="static">
+              <article class="project-card">
+                <div class="project-stack">Vibe Code - Kiro - JavaScript</div>
+                <h3>Don Bosco SmartSync</h3>
+                <p>
+                  A 100% static web app built using Kiro and Vibe Coding, automatically generating
+                  dining table allocations and morning assembly arrangements.
+                </p>
+                <a href="https://github.com/Clouds-3/Kiro-2.0#don-bosco-smartsync" target="_blank" rel="noreferrer">
+                  View project <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section-shell">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">03 - Experience</div>
+            <h2>Where I've worked.</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-date">Dec 2024 - Feb 2025</div>
+              <h3>Web Development Intern</h3>
+              <div class="timeline-meta">Queen Bugs Technology - Bengaluru, Karnataka</div>
+              <ul>
+                <li>Developed web apps in PHP with the CodeIgniter MVC framework and managed MySQL schemas.</li>
+                <li>Crafted responsive front-end interfaces with HTML5, CSS3, and Bootstrap.</li>
+              </ul>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">Jan 2026 - Apr 2026</div>
+              <h3>Full Stack Developer Intern</h3>
+              <div class="timeline-meta">Cognultsoft Analytics - Bengaluru, Karnataka</div>
+              <ul>
+                <li>Built and maintained full-stack features with React.js (TypeScript) and RESTful APIs.</li>
+                <li>Shipped a Doctor Appointment Management System with booking, rescheduling, and cancellation.</li>
+              </ul>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">June 2026 - Sep 2026</div>
+              <h3>AWS Cloud Practitioner Trainee</h3>
+              <div class="timeline-meta">Don Bosco Skill Mission - Bengaluru, Karnataka</div>
+              <ul>
+                <li>Gained hands-on experience with AWS core services including EC2, S3, IAM, RDS, Lambda, VPC, CloudWatch, and SNS.</li>
+                <li>Built and deployed cloud-based applications while learning AWS networking, security, storage, compute, and database fundamentals.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section-shell section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">04 - Capabilities</div>
+            <h2>The toolkit.</h2>
+          </div>
+          <div class="row g-4 skill-list">
+            <div class="col-md-6">
+              <div class="skill-item" data-level="90">
+                <div class="skill-head"><span>TypeScript</span><span>90%</span></div>
+                <div class="progress skill-progress"><div class="progress-bar"></div></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-item" data-level="88">
+                <div class="skill-head"><span>React.js</span><span>88%</span></div>
+                <div class="progress skill-progress"><div class="progress-bar"></div></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-item" data-level="85">
+                <div class="skill-head"><span>JavaScript</span><span>85%</span></div>
+                <div class="progress skill-progress"><div class="progress-bar"></div></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-item" data-level="75">
+                <div class="skill-head"><span>Python</span><span>75%</span></div>
+                <div class="progress skill-progress"><div class="progress-bar"></div></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-item" data-level="78">
+                <div class="skill-head"><span>PHP / CodeIgniter</span><span>78%</span></div>
+                <div class="progress skill-progress"><div class="progress-bar"></div></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-item" data-level="80">
+                <div class="skill-head"><span>MySQL &amp; Firebase</span><span>80%</span></div>
+                <div class="progress skill-progress"><div class="progress-bar"></div></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-item" data-level="85">
+                <div class="skill-head"><span>REST APIs</span><span>85%</span></div>
+                <div class="progress skill-progress"><div class="progress-bar"></div></div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-item" data-level="70">
+                <div class="skill-head"><span>AWS Cloud</span><span>70%</span></div>
+                <div class="progress skill-progress"><div class="progress-bar"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section-shell">
+        <div class="container">
+          <div class="section-heading">
+            <div class="eyebrow">05 - Education</div>
+            <h2>Foundations & credentials.</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="edu-card">
+                <div class="edu-date">Aug 2023 - Apr 2025</div>
+                <h3>Master of Computer Applications (MCA)</h3>
+                <p>Sacred Heart College (Autonomous), Tirupattur</p>
+                <div class="edu-gpa">GPA 7.78 / 10</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="edu-card">
+                <div class="edu-date">Apr 2024 - Apr 2025</div>
+                <h3>Diploma in Cyber Security</h3>
+                <p>Sacred Heart College (Autonomous), Tirupattur</p>
+                <div class="edu-gpa">GPA 8.12 / 10</div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="edu-card">
+                <div class="edu-date">Jul 2020 - May 2023</div>
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p>Don Bosco College, Yelagiri Hills</p>
+                <div class="edu-gpa">GPA 7.20 / 10</div>
+              </div>
+            </div>
+          </div>
+          <div class="row g-4 mt-1">
+            <div class="col-md-6">
+              <div class="edu-card wide-card">
+                <h3><i class="bi bi-award me-2"></i>Certifications</h3>
+                <ul class="mb-0">
+                  <li>AWS re/Start - AWS Cloud Practitioner, Don Bosco Skill Mission</li>
+                  <li>Mobile Application Development</li>
+                  <li>Data Science with Python - Sacred Heart College</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="edu-card wide-card accent-card">
+                <h3><i class="bi bi-stars me-2"></i>Honors</h3>
+                <p class="mb-0">Star Performance Award for the Internship Program 2024-25.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section section-shell">
+        <div class="container">
+          <div class="contact-card">
+            <div class="eyebrow">06 - Contact</div>
+            <h2>Let's build something worth watching.</h2>
+            <p>
+              If you need a developer who can move between front-end polish, back-end structure,
+              and cloud fundamentals, I would love to talk.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+              <a class="btn btn-brand btn-lg" href="mailto:samuvel9123@gmail.com">
+                <i class="bi bi-envelope me-2"></i>samuvel9123@gmail.com
+              </a>
+              <a class="btn btn-outline-light btn-lg" href="tel:+916369283239">
+                <i class="bi bi-telephone me-2"></i>+91 63692 83239
+              </a>
+            </div>
+            <div class="social-row mt-4">
+              <a href="https://github.com/Clouds-3" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/praveen-samuvel-86667b208/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <span><i class="bi bi-geo-alt me-2"></i>Villupuram, Tamil Nadu</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container text-center">
+        <div class="footer-line"></div>
+        <p class="mb-0">© <span id="year"></span> Praveen Samuvel</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/site.js"></script>
+  </body>
+</html>
